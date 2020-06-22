@@ -1,1 +1,1 @@
-Players are entry elements in the players structure. A player consists ony of a title (the player's name probably)
+Players are entry elements in the players structure. A player consists only of a title (the player's name, probably)
