@@ -23,7 +23,7 @@ The winner of the competition is the player who wins the final game.
 
 ### Winner Stays On
 
-Players decide who goes first by whichever means they prefer (bulling up is generally the way this is done) When the first game is determined gameplay commences.
+Players decide who goes first by whichever means they prefer (highest score for 3 darts is generally the way this is done) When the first game is determined gameplay commences.
 The winner of the game must immediately play the next player (at this time the next player is not automatically determined by the system, it's up to the official or players to decide who's next to play)
 The competition ends by agreement among the players or official. The winner is the player who ranked up the most wins over the competition.
 
